@@ -1,0 +1,6 @@
+Welcome to the shareOkey wiki!
+==============================
+
+Let's get started
+-----------------
+Beause I do not now how this wiki integrates with my git repo, this is a first try.
