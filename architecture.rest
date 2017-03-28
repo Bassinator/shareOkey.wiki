@@ -1,0 +1,27 @@
+Domain Model
+------------
+All objects need to be persisted on a Database.
+
+- Person
+  - ID provided by Single Sign On Service (AWS IAM)
+  - Description
+
+- Role
+  - Owner
+  - Borrower
+
+- Thing
+  something that can be borrowed
+
+
+Service Model
+-------------
+I chose a microservice architecture. Services need to be absolutely independent. In each service you can choose your own Programming language and tools. All microservices can be build and deployed 100% independently.	
+
+each domain class ist managed by its own micro service.
+objects of each domain class are persisted independently.
+
+On the amazon site there is a documented `AWS squirrelbin example`_  to show how to build a server less Webapp with AWS Lambda.
+
+.. _AWS squirrelbin example: https://aws.amazon.com/de/blogs/compute/the-squirrelbin-architecture-a-serverless-microservice-using-aws-lambda/
+
