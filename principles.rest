@@ -1,4 +1,5 @@
-shareOkey principles:
+shareOkey principles
+====================
 
 1. clean code (see the book named clean code from Robert C. Maritn)
 2. simplicity: simple to use and simple to evolve (everybody with the needed skills must be able to checkout the code, change it and deploy it to production in one day). No knowledge about the implementation needed, only user knowledge needed.
