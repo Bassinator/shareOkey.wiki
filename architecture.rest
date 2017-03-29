@@ -1,3 +1,9 @@
+Mircroservice Architecture
+--------------------------
+As an inspiration see this cool video OOP 2015 Keynote - Robert C. Martin ("Uncle Bob"): `Agility and Architecture`_
+
+.. _Agility and Architecture: https://www.youtube.com/watch?v=0oGpWmS0aYQ
+
 Domain Model
 ------------
 All objects need to be persisted on a Database.
@@ -24,4 +30,3 @@ objects of each domain class are persisted independently.
 On the amazon site there is a documented `AWS squirrelbin example`_  to show how to build a server less Webapp with AWS Lambda.
 
 .. _AWS squirrelbin example: https://aws.amazon.com/de/blogs/compute/the-squirrelbin-architecture-a-serverless-microservice-using-aws-lambda/
-
