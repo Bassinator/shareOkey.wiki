@@ -4,6 +4,8 @@ As an inspiration see this cool video OOP 2015 Keynote - Robert C. Martin ("Uncl
 
 .. _Agility and Architecture: https://www.youtube.com/watch?v=0oGpWmS0aYQ
 
+I want to implement microservices. Each service is developed in about two weeks and can totally be replaced in two weeks. So its OK for me to have some architectural dependencies wich are not easy to change. Because i start with aws lambda, my java code depends on some AWS libraries, but i can switch to another cloud provider with each micro service independently in max two weeks.
+
 Domain Model
 ------------
 All objects need to be persisted on a Database.
