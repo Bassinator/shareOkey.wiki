@@ -1,8 +1,9 @@
 shareOkey principles
 ====================
 
-1. clean code (see the book named clean code from Robert C. Maritn)
-2. simplicity: simple to use and simple to evolve (everybody with the needed skills must be able to checkout the code, change it and deploy it to production in one day). No knowledge about the implementation needed, only user knowledge needed.
-3. Automation: I strive to automate everything, what is possible.
+1. clean code: Code is self explanatory (see the book named clean code from Robert C. Martin)
+2. simple to change: architectural decisions are easy to be changed in the future. (there is a great video on youtube around. Do not remember the link)
+3. automate everything: everything is captured in a kind of source code. (see Infrastructure as Code
+Managing Servers in the Cloud from Kief Morris)
 4. Try things out: Diversity regarding tools, programming languages etc. is desired, because this is mainly an educational project. But all other principled must be complied with.
 5. Everybody is welcome to participate.
