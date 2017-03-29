@@ -1,5 +1,8 @@
-Documentation how i implemented my first java lambda fuction
-------------------------------------------------------------
+Documentation how i implemented my first java lambda function
+-------------------------------------------------------------
+
+*Ideally the following steps can all be automated and documented by running code. But i first need to do it manually to understand it.*
+
 1. Go to AWS Lambda Service.
 2. Select basic Function
 3. Connect Api Gateway as a trigger
@@ -8,3 +11,4 @@ Documentation how i implemented my first java lambda fuction
 6. implement the function in Java
   - install `AWS Toolkit for Eclipse`_ (Later I will learn how to integrate in gradle, because i want to minimise effort to dive in development) 
 .. _AWS Toolkit for Eclipse: http://docs.aws.amazon.com/toolkit-for-eclipse/v1/user-guide/setup-install.html
+7. Create AWS IAM User and admin role to connect with the eclipse toolkit.
