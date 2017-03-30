@@ -1,0 +1,7 @@
+Welcome to the shareOkey wiki!
+
+**A shared economy experiment.**
+
+Project Goal
+============
+The goal of this project is to develop an online service to share things which is easy to use and where everybody can easily participate in development.
