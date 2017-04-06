@@ -1,0 +1,5 @@
+This is a temporary documentation how i setup my Development Environment. I Will try to automate it even more.
+
+- Install virtualbox and Vagrant.
+  http://sourabhbajaj.com/mac-setup/Vagrant/README.html
+  ( but use *vagrant box add centos/7*)
